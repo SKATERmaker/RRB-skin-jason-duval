@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "skins": [
+    {
+      "id": "Jason Duval",
+      "name": "Jason Duval",
+      "author": "SKATERmaker",
+      "description": "Jason Duval convertido para .rrbskins.",
+      "category": "Personagem",
+      "sizeMB": 33.19,
+      "version": "1.0",
+      "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-jason-duval/main/assets/Jason%20Duval.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-jason-duval/main/skins/Jason%20Duval.rrbskins",
+      "mobileWeight": "muito pesado",
+      "meshes": 0,
+      "textures": 0
+    }
+  ]
+}
